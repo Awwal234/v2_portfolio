@@ -42,7 +42,7 @@ const experiences = [
     period: 'Nov 2024 — Dec 2026',
     link: 'https://firepipsfx.com',
     icon: 'https://www.google.com/s2/favicons?domain=firepipsfx.com&sz=64',
-    preview: '/exp/firepipsfx_page.png',
+    preview: '/exp/firepipsfx_page.preview.jpg',
     mark: 'F',
     detail: 'Built a high-performance learning platform for 10k+ monthly users, with reusable systems and payment flows.',
   },
@@ -52,7 +52,7 @@ const experiences = [
     period: 'Sep 2022 — Oct 2024',
     link: 'https://tred.finance',
     icon: '/exp/tred_logo.png',
-    preview: '/exp/tred_page.png',
+    preview: '/exp/tred_page.preview.jpg',
     mark: 'T',
     detail: 'Designed responsive finance experiences and automated support workflows with Vue.js, Python and Telegram.',
   },
@@ -283,7 +283,12 @@ const skills = [
           <span aria-hidden="true">{{ mobilePreview?.company === job.company ? '−' : '+' }}</span>
         </button>
         <figure v-if="mobilePreview?.company === job.company" class="mobile-experience-preview">
-          <img :src="job.preview" :alt="`${job.company} website preview`" />
+          <img
+            :src="job.preview"
+            :alt="`${job.company} website preview`"
+            loading="lazy"
+            decoding="async"
+          />
         </figure>
       </article>
 
@@ -383,6 +388,7 @@ const skills = [
         :key="activeExperience.company"
         :src="activeExperience.preview"
         :alt="`${activeExperience.company} website preview`"
+        decoding="async"
       />
     </div>
   </main>

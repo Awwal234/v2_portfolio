@@ -995,29 +995,21 @@ footer > a:hover .footer-mail-icon {
 }
 
 @media (min-width: 761px) and (hover: hover) and (pointer: fine) {
-  *,
-  *::before,
-  *::after {
+  html,
+  body {
     cursor: url('/pointer/Type=Pointer.png') 5 1, auto;
   }
 
   a,
   button,
-  .topbar nav button,
-  .inline-work-link,
+  a *,
+  button *,
   [role='button'],
+  [role='button'] *,
   summary,
-  label[for] {
-    cursor: url('/pointer/Type=Pointer_active.png') 5 1, pointer;
-  }
-
-  a:active,
-  button:active,
-  .topbar nav button:active,
-  .inline-work-link:active,
-  [role='button']:active,
-  summary:active,
-  label[for]:active {
-    cursor: url('/pointer/Type=Pointer_active.png') 5 1, pointer;
+  summary *,
+  label[for],
+  label[for] * {
+    cursor: url('/pointer/Type=Pointer_active.png') 5 1, pointer !important;
   }
 }
