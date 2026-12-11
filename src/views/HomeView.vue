@@ -267,7 +267,10 @@ const skills = [
                 <span>{{ job.mark }}</span>
                 <img :src="job.icon" alt="" @error="($event.target as HTMLImageElement).style.display = 'none'" />
               </span>
-              {{ job.company }} <span class="external-arrow">↗</span>
+              {{ job.company }}
+              <svg class="external-arrow" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M4.5 11.5 11.5 4.5M5 4.5h6.5V11" />
+              </svg>
             </a>
           </div>
           <p class="period">{{ job.period }}</p>

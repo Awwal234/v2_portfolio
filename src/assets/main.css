@@ -327,7 +327,14 @@ footer a:hover {
 
 .job-company .external-arrow {
   display: inline-block;
+  width: 14px;
+  height: 14px;
   margin-left: 3px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
   transition: transform 180ms ease;
 }
 
